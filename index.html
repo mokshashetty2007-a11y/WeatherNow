@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow - Weather Dashboard</title>
+    <meta name="description" content="WeatherNow is a real-time weather dashboard that lets you search for cities and view current temperature, humidity, wind speed and weather conditions.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="topbar">
+            <h2>☀ WeatherNow</h2>
+            <span>LIVE WEATHER</span>
+        </header>
+
+        <section class="intro">
+            <p>YOUR WEATHER, AT A GLANCE</p>
+            <h1>Weather Dashboard</h1>
+            <p>Find current weather conditions for any city.</p>
+        </section>
+
+        <form id="search-form">
+            <input
+                type="text"
+                id="city-input"
+                placeholder="Enter city name..."
+                required
+            >
+            <button type="submit" id="search-button">
+                Search
+            </button>
+        </form>
+
+        <p id="status" role="status">Search for a city to see its weather.</p>
+
+        <section id="weather-card" hidden>
+            <h2 id="city-name">City Name</h2>
+            <div class="weather-icon" id="weather-icon">
+                ☀️
+            </div>
+            <div class="temperature">
+                <span id="temperature">--</span>°C
+            </div>
+            <h3 id="weather-description">Weather condition</h3>
+            <p id="last-updated" class="last-updated">
+                Last updated: --
+            </p>
+            <div class="details">
+
+                <div class="detail-box">
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-box">
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail-box">
+                    <p>Feels Like</p>
+                    <h3 id="feels-like">--°C</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Built using HTML, CSS and JavaScript</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
